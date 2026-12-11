@@ -3,7 +3,7 @@
 **AI Product Builder · AI Designer · FDE**  
 Turning Agent systems, harnesses, and RAG into clear product experiences and reliable delivery.
 
-[Portfolio — sunshine-lang.github.io ↗](https://sunshine-lang.github.io/) · [Email — 1621354073@qq.com](mailto:1621354073@qq.com)
+[Portfolio — sunshine-lang.github.io ↗](https://sunshine-lang.github.io/) · [Email — xiaoyd7up@gmail.com](mailto:xiaoyd7up@gmail.com)
 
 ---
 
