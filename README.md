@@ -1,3 +1,12 @@
+<a href="https://sunshine-lang.github.io/">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sunshine-press-mobile-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunshine-press-still.svg">
+    <source media="(max-width: 600px)" srcset="./assets/sunshine-press-mobile.svg">
+    <img width="100%" src="./assets/sunshine-press.svg" alt="Sunshine · AI Product Builder、AI Designer、FDE。点击进入个人作品集。">
+  </picture>
+</a>
+
 # Hi, I'm Sunshine
 
 **AI Product Builder · AI Designer · FDE**  
