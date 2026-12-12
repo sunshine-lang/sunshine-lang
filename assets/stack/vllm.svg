@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="37" viewBox="0 0 83 37" role="img" aria-label="vLLM">
+  <title>vLLM</title>
+  <rect x=".5" y="2.5" width="81" height="31" rx="7" fill="#fff1e1" stroke="#edcba8"/>
+  <g transform="translate(10 9) scale(.75)" color="#ad4c20" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.6 1.4 3 14.2h7.8l-1 8.4L21 9.3h-8.6Z" stroke-width="1.6" fill="currentColor"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#753414">vLLM</text>
+</svg>

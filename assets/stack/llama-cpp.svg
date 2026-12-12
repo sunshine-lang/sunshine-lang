@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="37" viewBox="0 0 107 37" role="img" aria-label="llama.cpp">
+  <title>llama.cpp</title>
+  <rect x=".5" y="2.5" width="105" height="31" rx="7" fill="#fff1e1" stroke="#edcba8"/>
+  <g transform="translate(10 9) scale(.75)" color="#ad4c20" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 21V10q0-2 2.4-3.2L6.2 2q3.6.7 4.3 4h4Q15.4 3.1 19 2v7.5q2.6 3.9 2 7.3-.4 3.2-5.7 3.2H11l-1.5 2"/><path d="M12.5 15.4q1.3-2.2 3.7-.2M14.2 15v2M9.5 10h.3M17.1 10h.3"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#753414">llama.cpp</text>
+</svg>

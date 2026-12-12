@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="37" viewBox="0 0 83 37" role="img" aria-label="Agent">
+  <title>Agent</title>
+  <rect x=".5" y="2.5" width="81" height="31" rx="7" fill="#254451" stroke="#375a68"/>
+  <g transform="translate(10 9) scale(.75)" color="#ffad71" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="6.5" width="19" height="14.5" rx="4"/>
+    <path d="M12 6V3M9 16.5h6M.7 12.5v3m22.6-3v3"/>
+    <circle cx="12" cy="2.5" r="1.7" fill="currentColor" stroke="none"/>
+    <path d="M8.5 11.5v1.2m7-1.2v1.2" stroke-width="2.4"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#fff5df">Agent</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="37" viewBox="0 0 182 37" role="img" aria-label="Harness Engineering">
+  <title>Harness Engineering</title>
+  <rect x=".5" y="2.5" width="180" height="31" rx="7" fill="#254451" stroke="#375a68"/>
+  <g transform="translate(10 9) scale(.75)" color="#ffad71" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.4" y="2.2" width="7" height="6.8" rx="1.5"/>
+    <rect x="15.5" y="15" width="7" height="6.8" rx="1.5"/>
+    <path d="M9 5.6H19v5m-3-3 3 3 3-3M15 18.4H5v-5m-3 3 3-3 3 3"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#fff5df">Harness Engineering</text>
+</svg>

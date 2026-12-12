@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="37" viewBox="0 0 109 37" role="img" aria-label="Workflow">
+  <title>Workflow</title>
+  <rect x=".5" y="2.5" width="107" height="31" rx="7" fill="#e5f1ec" stroke="#bdd9d0"/>
+  <g transform="translate(10 9) scale(.75)" color="#22665c" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="7" height="6" rx="1.4"/><rect x="14.5" y="15" width="7" height="6" rx="1.4"/><path d="M5.5 9v6q0 3 3 3h6M12 6h6v5m-3-2.8 3 3 3-3"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#174d46">Workflow</text>
+</svg>

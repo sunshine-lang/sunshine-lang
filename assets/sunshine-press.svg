@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
-<title id="title">Sunshine · AI Product Builder · AI Designer · FDE</title>
+<title id="title">Sunshine · AI Builder · Agent Engineering · AI Product</title>
 <desc id="desc">我喜欢把 AI 做成真正有人用的产品。落日下，一台蓝色机械印刷机转动齿轮，送出印有图画的纸张。点击横幅进入个人网站。</desc>
 <style>
   .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; font-weight: 600 }
@@ -364,11 +364,11 @@
 
 <!-- Lettering cut for this masthead. The i is dotted with the sun. -->
 <g fill="#1a3544">
-  <g class="mono" font-size="20.5" letter-spacing="1" transform="translate(65 95)">
-    <text>AI PRODUCT BUILDER</text>
-    <path d="M262 -17l-8 20M457 -17l-8 20" stroke="#b5502b" stroke-width="3"/>
-    <text x="285">AI DESIGNER</text>
-    <text x="480">FDE</text>
+  <g class="mono" font-size="20" letter-spacing=".6" transform="translate(65 95)">
+    <text>AI BUILDER</text>
+    <path d="M145 -17l-8 20M400 -17l-8 20" stroke="#b5502b" stroke-width="3"/>
+    <text x="163">AGENT ENGINEERING</text>
+    <text x="419">AI PRODUCT</text>
   </g>
   <g transform="translate(61 139) scale(.943 1.125)">
     <path d="M76 8C66 4 55 0 41 0C17 0 3 12 3 31C3 47 14 55 33 62L43 66C55 71 61 75 61 84C61 93 53 100 40 100C23 100 14 89 8 70H1L3 100Q19 107 40 107C65 107 82 96 82 74C82 58 72 49 51 41L38 36C25 31 22 27 22 20C22 11 29 6.5 40 6.5Q61 6.5 69 32H76Z"/>

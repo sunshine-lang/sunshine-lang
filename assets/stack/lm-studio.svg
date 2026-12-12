@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="37" viewBox="0 0 112 37" role="img" aria-label="LM Studio">
+  <title>LM Studio</title>
+  <rect x=".5" y="2.5" width="110" height="31" rx="7" fill="#fff1e1" stroke="#edcba8"/>
+  <g transform="translate(10 9) scale(.75)" color="#ad4c20" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="15" rx="3"/><path d="M8 21h8m-4-3v3M6.2 10.5l2.6-2.7L12 13l3.1-5.2 2.6 2.7"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#753414">LM Studio</text>
+</svg>

@@ -3,44 +3,85 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sunshine-press-mobile-still.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunshine-press-still.svg">
     <source media="(max-width: 600px)" srcset="./assets/sunshine-press-mobile.svg">
-    <img width="100%" src="./assets/sunshine-press.svg" alt="Sunshine · AI Product Builder、AI Designer、FDE。点击进入个人作品集。">
+    <img width="100%" src="./assets/sunshine-press.svg" alt="Sunshine · AI Builder、Agent Engineering、AI Product。点击进入个人作品集。">
   </picture>
 </a>
 
-# Hi, I'm Sunshine
+## 👋 你好，我是 Sunshine
 
-**AI Product Builder · AI Designer · FDE**  
-Turning Agent systems, harnesses, and RAG into clear product experiences and reliable delivery.
+我是一名有研发背景的 **AI Builder**。做过大模型推理评测，也参与过企业 AI 应用的交付。
 
-[Portfolio — sunshine-lang.github.io ↗](https://sunshine-lang.github.io/) · [Email — xiaoyd7up@gmail.com](mailto:xiaoyd7up@gmail.com)
+最近在做 Agent 工作台和图文创作工具。从画原型到写代码，我都喜欢自己动手。
 
----
+🌐 [个人网站](https://sunshine-lang.github.io/)  ·  ✉️ [联系我](mailto:xiaoyd7up@gmail.com)
 
-## About
+## 💡 What I Build
 
-从 AI 研发、模型部署与企业交付出发，走向 **AI 产品、体验设计与 FDE**。  
-我关注的不只是模型“能不能做到”，更关心它能否进入真实业务流程、降低用户的理解与使用成本，并形成可验证的交付结果。
-
-- **Agent & Harness Engineering** — 设计可控、可观测、可复用的智能体工作台、Skills 与插件系统
-- **RAG & Knowledge Workflows** — 将混合检索、事实核验与知识生产组织成可落地的产品能力
-- **Experience & Visual Systems** — 用信息架构、交互和视觉系统把复杂技术转化为清晰易用的产品体验
-- **Reliable Delivery** — 打通从原型验证、部署评测到工具与文档沉淀的交付闭环（开放 **AI PM / FDE** 机会与合作）
-
-## Selected Projects
-
-| Project | Focus | Overview |
+| 🤖 Agent | ⚡ Inference | 🎨 Product |
 | :--- | :--- | :--- |
-| **[Sfumato AI](https://github.com/sunshine-lang/sfumatoAI-writing-skill)** | Content & Visual Skill | 多模态知识图文工作流：从多元素材选题与事实核验出发，交付逐页脚本、统一视觉、3:4 配图与发布文案 |
-| **[Valet](https://github.com/sunshine-lang/Valet)** | Agent Workbench | 可复用的 AI Agent 可视化工作台：覆盖模型决策、工具执行、权限确认与全链路运行追踪 |
-| **[GEO AI SkillKit](https://github.com/sunshine-lang/geo-ai-skillkit)** | Agent Skills & CLI | 证据优先的多平台 GEO 工作流：覆盖诊断、商业关键词、可溯源写作、多平台改写与前后对比监测 |
-| **[DSH Plugins](https://github.com/sunshine-lang/dsh-plugins)** | Harness Ecosystem | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 开源插件统一入口：实时天气（[dsh-weather](https://github.com/sunshine-lang/dsh-weather)）、本地 PDF 解析（[dsh-pdf](https://github.com/sunshine-lang/dsh-pdf)）与插件脚手架（[dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template)） |
+| 让用户看清 Agent 在做什么，哪些操作需要自己确认。 | 在测试环境里比较不同并发下的响应速度、吞吐量和显存占用。 | 把想法做成交互原型，拿用户日常的任务试一遍。 |
 
-## Stack & Practice
+## ⭐ Featured Projects
 
-- **AI & Agents** — Agent Workflows · Context & Harness Engineering · Codex / Claude Code / DSH Skills · Hybrid RAG (Vector + BM25) · vLLM
-- **Product & Design** — AI Product Strategy · Information Architecture · Interaction & Visual Systems · Deliverable Documentation
-- **Engineering** — Python · FastAPI · TypeScript · React · Vue 3 · Tailwind CSS · PostgreSQL / PGVector · Docker · Linux
+| 项目 | 它解决什么问题 | Stars |
+| :--- | :--- | :---: |
+| 🎨 **[Sfumato AI](https://github.com/sunshine-lang/sfumatoAI-writing-skill)** | 从长文、网页和截图里选题，核查资料，排成一组知识图文。[看成品 ↗](https://github.com/sunshine-lang/sfumatoAI-writing-skill#实际产出示例) | <a href="https://github.com/sunshine-lang/sfumatoAI-writing-skill/stargazers"><img alt="sfumatoAI-writing-skill stars" src="https://img.shields.io/github/stars/sunshine-lang/sfumatoAI-writing-skill?style=flat-square&amp;label=%E2%98%85&amp;labelColor=294654&amp;color=B84D27"></a> |
+| 🤖 **[Valet](https://github.com/sunshine-lang/Valet)** | Agent 卡在哪一步？展开运行记录，查看工具调用和返回结果。[看截图 ↗](https://github.com/sunshine-lang/Valet/blob/main/docs/assets/valet-egolite-trace-2026-10-12.png) | <a href="https://github.com/sunshine-lang/Valet/stargazers"><img alt="Valet stars" src="https://img.shields.io/github/stars/sunshine-lang/Valet?style=flat-square&amp;label=%E2%98%85&amp;labelColor=294654&amp;color=B84D27"></a> |
+| 🔎 **[GEO AI SkillKit](https://github.com/sunshine-lang/geo-ai-skillkit)** | 用同一组问题，对比发文前后豆包的回答和引用来源。[看流程 ↗](https://github.com/sunshine-lang/geo-ai-skillkit#它解决什么问题) | <a href="https://github.com/sunshine-lang/geo-ai-skillkit/stargazers"><img alt="geo-ai-skillkit stars" src="https://img.shields.io/github/stars/sunshine-lang/geo-ai-skillkit?style=flat-square&amp;label=%E2%98%85&amp;labelColor=294654&amp;color=B84D27"></a> |
+| 🧩 **[DSH Plugins](https://github.com/sunshine-lang/dsh-plugins)** | 为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 提供[天气查询](https://github.com/sunshine-lang/dsh-weather)、[本地 PDF 解析](https://github.com/sunshine-lang/dsh-pdf)和[插件模板](https://github.com/sunshine-lang/dsh-plugin-template)。 | <a href="https://github.com/sunshine-lang/dsh-plugins/stargazers"><img alt="dsh-plugins stars" src="https://img.shields.io/github/stars/sunshine-lang/dsh-plugins?style=flat-square&amp;label=%E2%98%85&amp;labelColor=294654&amp;color=B84D27"></a> |
+
+## 🌱 Open Source
+
+**[ByteDance DeerFlow](https://github.com/bytedance/deer-flow)**  ·  两项改动已合并
+
+- [#5041](https://github.com/bytedance/deer-flow/pull/5041) 让脚本用个人访问令牌调用 API。令牌沿用用户权限，用户可随时撤销。
+- [#5092](https://github.com/bytedance/deer-flow/pull/5092) 将查看任务进度的请求设为只读，避免意外中断或回滚任务。
+
+## 🛠️ Tech Stack
+
+**Agent & Harness**
+
+<p>
+  <img src="./assets/stack/agent.svg" alt="Agent">
+  <img src="./assets/stack/mcp.svg" alt="MCP">
+  <img src="./assets/stack/skills.svg" alt="Skills">
+  <img src="./assets/stack/context.svg" alt="Context Engineering">
+  <img src="./assets/stack/harness.svg" alt="Harness Engineering">
+</p>
+
+**LLM Inference**
+
+<p>
+  <img src="./assets/stack/vllm.svg" alt="vLLM">
+  <img src="./assets/stack/sglang.svg" alt="SGLang">
+  <img src="./assets/stack/llama-cpp.svg" alt="llama.cpp">
+  <img src="./assets/stack/omlx.svg" alt="oMLX">
+  <img src="./assets/stack/lm-studio.svg" alt="LM Studio">
+  <img src="./assets/stack/docker.svg" alt="Docker">
+</p>
+
+**AI Applications**
+
+<p>
+  <img src="./assets/stack/rag.svg" alt="RAG">
+  <img src="./assets/stack/hybrid-search.svg" alt="Hybrid Search">
+  <img src="./assets/stack/workflow.svg" alt="Workflow">
+  <img src="./assets/stack/dify.svg" alt="Dify">
+  <img src="./assets/stack/langflow.svg" alt="Langflow">
+</p>
+
+**Engineering**
+
+<p>
+  <img src="./assets/stack/python.svg" alt="Python">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript">
+  <img src="./assets/stack/react.svg" alt="React">
+  <img src="./assets/stack/vue.svg" alt="Vue">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="./assets/stack/linux.svg" alt="Linux">
+</p>
 
 ---
 
-*From model capability to clear experience and reliable delivery.* · [sunshine-lang.github.io ↗](https://sunshine-lang.github.io/)
+欢迎交流 AI 产品与 FDE 机会。 [联系我 ↗](mailto:xiaoyd7up@gmail.com)

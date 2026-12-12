@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="37" viewBox="0 0 180 37" role="img" aria-label="Context Engineering">
+  <title>Context Engineering</title>
+  <rect x=".5" y="2.5" width="178" height="31" rx="7" fill="#254451" stroke="#375a68"/>
+  <g transform="translate(10 9) scale(.75)" color="#ffad71" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m1.5 7 10.5-5 10.5 5-10.5 5Z"/>
+    <path d="m2 12 10 4.9L22 12M2 17l10 5 10-5"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#fff5df">Context Engineering</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="37" viewBox="0 0 143 37" role="img" aria-label="Hybrid Search">
+  <title>Hybrid Search</title>
+  <rect x=".5" y="2.5" width="141" height="31" rx="7" fill="#e5f1ec" stroke="#bdd9d0"/>
+  <g transform="translate(10 9) scale(.75)" color="#22665c" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9.8" cy="9.8" r="7.5"/><path d="m15.3 15.3 6.5 6.5M6.2 8H14M6.2 11.4h5.6"/>
+  </g>
+  <text x="35" y="22.6" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#174d46">Hybrid Search</text>
+</svg>
