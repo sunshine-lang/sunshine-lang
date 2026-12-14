@@ -11,7 +11,7 @@
 
 我是一名有研发背景的 **AI Builder**。做过大模型推理评测，也参与过企业 AI 应用的交付。
 
-最近在做 Agent 工作台和图文创作工具。从画原型到写代码，我都喜欢自己动手。
+最近在做 Agent 工作台和图文创作工具，享受把一个想法从零做成产品的过程。
 
 🌐 [个人网站](https://sunshine-lang.github.io/)  ·  ✉️ [联系我](mailto:xiaoyd7up@gmail.com)
 
